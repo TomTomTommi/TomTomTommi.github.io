@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore 22 Stereo Geometry Transformer reconstructions and compare interactive metric point clouds across five stereo models.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Stereo Geometry Transformer">
+  <meta property="og:description" content="Explore Stereo Geometry Transformer and compare metric point clouds across 17 real-world scenes.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://tomtomtommi.github.io/SGT/assets/figures/teaser.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="citation_title" content="Stereo Geometry Transformer">
+  <meta name="citation_author" content="Junpeng Jing">
+  <meta name="citation_author" content="Yihan Wang">
+  <meta name="citation_author" content="Zhelun Shen">
+  <meta name="citation_author" content="Rolandos Alexandros Potamias">
+  <meta name="citation_author" content="Stefanos Zafeiriou">
+  <meta name="citation_author" content="Jiankang Deng">
+  <meta name="citation_pdf_url" content="https://tomtomtommi.github.io/SGT/assets/paper/SGT.pdf">
+  <title>Stereo Geometry Transformer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css?v=7">
+  <link rel="preload" href="assets/fonts/DM-Sans-400.ttf" as="font" type="font/ttf" crossorigin>
+  <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.js"}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#sgt-results">Skip to SGT results</a>
+  <main id="top">
+    <header class="hero section-wrap">
+      <h1>Stereo Geometry Transformer</h1>
+      <div class="authors" aria-label="Authors">
+        <div class="author-row">
+          <span><a href="https://tomtomtommi.github.io/">Junpeng Jing</a><sup>1</sup>,</span>
+          <span><a href="https://memoryslices.github.io/">Yihan Wang</a><sup>2</sup>,</span>
+          <span><a href="https://gallenszl.github.io/">Zhelun Shen</a><sup>1</sup>,</span>
+          <span><a href="https://rolpotamias.github.io/">Rolandos Alexandros Potamias</a><sup>1</sup>,</span>
+        </div>
+        <div class="author-row">
+          <span><a href="https://wp.doc.ic.ac.uk/szafeiri/">Stefanos Zafeiriou</a><sup>1</sup>,</span>
+          <span><a href="https://jiankangdeng.github.io/">Jiankang Deng</a><sup>1</sup></span>
+        </div>
+      </div>
+      <p class="affiliations"><span><sup>1</sup> Imperial College London</span><span><sup>2</sup> Princeton University</span></p>
+      <div class="hero-actions">
+        <a class="button button-secondary" href="assets/paper/SGT.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg>Paper</a>
+        <a class="button button-secondary" id="code-link" href="https://github.com/TomTomTommi/SGT" target="_blank" rel="noopener">Code</a>
+        <a class="button" href="#comparison"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5v8l-9 5-9-5V8zm0 9 9-4m-9 4L3 8m9 4v9"/></svg>Interactive Demo</a>
+        <a class="button" href="#citation">BibTeX</a>
+      </div>
+    </header>
+
+    <section class="section-wrap wide sgt-results" id="sgt-results" aria-label="SGT reconstructions">
+      <div class="comparison-shell">
+        <div id="sgt-controls" hidden>
+          <div class="scene-nav">
+            <label class="scene-selector" for="sgt-scene">Scene
+              <select id="sgt-scene">
+                <option value="026">Lockers</option>
+                <option value="029">Bananas on a table</option>
+                <option value="031">Lounge corner</option>
+                <option value="032">Tables and chairs</option>
+                <option value="036">Hanging plant</option>
+                <option value="040">Kitchen sink</option>
+                <option value="041">Ceiling ducts</option>
+                <option value="043">Stairwell</option>
+                <option value="044">Cafeteria</option>
+                <option value="045">Metal grille</option>
+                <option value="047">Jars and a plant</option>
+                <option value="055" selected>Indoor palms</option>
+                <option value="080">Wall light installation</option>
+                <option value="087">Green corridor</option>
+                <option value="101">Rental bicycles</option>
+                <option value="114">Bicycle racks</option>
+                <option value="128">Spiky plants</option>
+                <option value="130">Sculpture display</option>
+                <option value="134">Long corridor</option>
+                <option value="270">Benches and wall art</option>
+                <option value="288">Grand piano</option>
+                <option value="299">Basin from the side</option>
+              </select>
+            </label>
+            <div class="scene-step">
+              <button id="sgt-previous" type="button">Previous</button>
+              <button id="sgt-next" type="button">Next</button>
+            </div>
+          </div>
+          <div class="scene-thumbnails" id="sgt-thumbnails" role="group" aria-label="SGT scenes"></div>
+        </div>
+        <div class="image-grid">
+          <figure>
+            <button class="figure-button" type="button" data-sgt-image="input" data-enlarge="assets/sgt-results/055/input.webp" data-title="Left input" aria-label="Enlarge the left input">
+              <img src="assets/sgt-results/055/input.webp" width="880" height="495" alt="Left input showing indoor palms" decoding="async">
+            </button>
+            <figcaption>Left input</figcaption>
+          </figure>
+          <figure>
+            <button class="figure-button" type="button" data-sgt-image="disparity" data-enlarge="assets/sgt-results/055/disparity.webp" data-title="SGT disparity" aria-label="Enlarge the SGT disparity map">
+              <img src="assets/sgt-results/055/disparity.webp" width="880" height="495" alt="SGT disparity map of indoor palms" decoding="async">
+            </button>
+            <figcaption>SGT disparity</figcaption>
+          </figure>
+        </div>
+        <figure class="sgt-cloud">
+          <figcaption>
+            <strong id="sgt-cloud-label">SGT point cloud</strong>
+            <button id="sgt-cloud-reset" type="button" hidden>Reset view</button>
+          </figcaption>
+          <div class="sgt-cloud-stage" id="sgt-cloud-stage">
+            <button class="figure-button" type="button" data-sgt-image="cloud" data-enlarge="assets/sgt-results/055/oblique.webp" data-title="Oblique preview of the SGT point cloud" aria-label="Enlarge the SGT point cloud preview">
+              <img src="assets/sgt-results/055/oblique.webp" width="1280" height="800" alt="Oblique preview of the SGT point cloud of indoor palms" decoding="async">
+            </button>
+            <canvas id="sgt-cloud-canvas" tabindex="0" aria-describedby="sgt-cloud-help" aria-label="Interactive SGT point cloud" hidden></canvas>
+          </div>
+          <p class="sgt-cloud-note" id="sgt-cloud-help" hidden>Drag to rotate · Right-drag to pan · Scroll to zoom</p>
+          <p class="sgt-cloud-note" id="sgt-cloud-status" role="status" hidden></p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-wrap benchmark-overview" aria-labelledby="benchmark-overview-title">
+      <h2 id="benchmark-overview-title">Quantitative Overview</h2>
+      <figure class="paper-figure">
+        <button class="figure-button" data-enlarge="assets/figures/radar.png" data-title="Benchmark radar chart" aria-label="Enlarge the benchmark radar chart">
+          <img src="assets/figures/radar.png" width="1190" height="1025" alt="Radar chart comparing SGT with the best listed baseline on eight zero-shot and fine-tuned metrics across ETH3D, KITTI, and Middlebury.">
+        </button>
+        <figcaption>Each axis compares SGT with the strongest reported baseline for that metric. Blue labels show zero-shot results and green labels show fine-tuned leaderboard results.</figcaption>
+      </figure>
+    </section>
+
+    <section class="comparison-section" id="comparison" aria-labelledby="comparison-title">
+      <div class="section-wrap wide">
+        <header class="section-heading">
+          <h2 id="comparison-title">Interactive Comparison</h2>
+        </header>
+        <div class="comparison-shell">
+          <p id="global-error" role="alert" hidden></p>
+          <noscript><p>Enable JavaScript to rotate and compare point clouds.</p></noscript>
+          <div class="scene-nav">
+            <label class="scene-selector" for="scene-select">Scene<select id="scene-select" disabled><option>Potted plants</option></select></label>
+            <div class="scene-step"><span id="scene-position" aria-live="polite">05 / 17</span><button id="previous-scene" type="button" disabled>Previous</button><button id="next-scene" type="button" disabled>Next</button></div>
+          </div>
+          <div class="scene-thumbnails" id="scene-thumbnails" aria-label="Choose one of the 17 scenes"></div>
+          <div class="selected-scene"><strong id="scene-title">Potted plants</strong></div>
+          <div class="toolbar">
+            <div class="model-selectors"><label for="model-a">Compare<select id="model-a" disabled><option value="foundation">FoundationStereo</option><option value="waft">WAFT-Stereo</option><option value="prompt">PromptStereo</option><option value="monsterpp">MonSter++</option><option value="ours">SGT (ours)</option></select></label><span class="versus" aria-hidden="true">with</span><label for="model-b">Model<select id="model-b" disabled><option value="ours">SGT (ours)</option><option value="foundation">FoundationStereo</option><option value="waft">WAFT-Stereo</option><option value="prompt">PromptStereo</option><option value="monsterpp">MonSter++</option></select></label></div>
+            <div class="view-controls" id="view-controls"><label class="check"><input id="link-views" type="checkbox" checked>Link views</label><button id="reset-view" type="button">Reset view</button></div>
+          </div>
+          <details class="viewer-notes" id="image-comparison" open>
+            <summary>Input images and disparity maps</summary>
+            <div class="image-grid">
+              <figure><img id="input-image" src="assets/scenes/100/input.5289a92db632.webp" alt="Left camera input: potted plants" width="880" height="495" loading="lazy"><figcaption>Input image<div class="camera-toggle" role="group" aria-label="Input camera"><button id="camera-left" type="button" aria-pressed="true">Left</button><button id="camera-right" type="button" aria-pressed="false" disabled>Right</button></div></figcaption></figure>
+              <figure><img id="disparity-a" src="assets/scenes/100/foundation.a5b115d10c37.webp" alt="FoundationStereo disparity" width="880" height="495" loading="lazy"><figcaption>Disparity<span id="disparity-label-a">FoundationStereo</span></figcaption></figure>
+              <figure><img id="disparity-b" src="assets/scenes/100/ours.0d1b912a38be.webp" alt="SGT disparity" width="880" height="495" loading="lazy"><figcaption>Disparity<span id="disparity-label-b">SGT (ours)</span></figcaption></figure>
+            </div>
+            <div class="disparity-key"><span>Disparity</span><span>0 px</span><span class="colorbar" aria-hidden="true"></span><span id="disparity-max">169.2 px</span><span>Same colour scale across models</span></div>
+          </details>
+          <div id="point-clouds">
+          <div class="cloud-grid">
+            <section class="cloud-panel" id="panel-a" aria-label="Left point cloud">
+              <div class="cloud-heading"><h3 id="cloud-label-a">FoundationStereo</h3><button class="fullscreen" type="button" data-panel="panel-a">Expand</button></div>
+              <div class="cloud-options">
+                <label for="depth-limit-a">Depth limit<select id="depth-limit-a"><option value="none">No clamp</option><option value="5">5 m</option><option value="10">10 m</option><option value="20">20 m</option><option value="50">50 m</option><option value="100">100 m</option></select></label>
+                <label for="resolution-a">Detail<select id="resolution-a" disabled><option value="preview" selected>Fast</option><option value="detail">Detailed</option></select></label>
+              </div>
+              <div class="cloud-stage" id="stage-a"><canvas id="canvas-a" tabindex="0" aria-label="Left 3D point cloud. Drag to rotate, right-drag to pan, scroll to zoom. Arrow keys rotate; plus and minus zoom."></canvas><div class="loading" id="loading-a" role="status">Loading interactive view…</div></div>
+              <button class="retry-detail" id="retry-detail-a" type="button" hidden>Retry detailed view</button>
+            </section>
+            <section class="cloud-panel" id="panel-b" aria-label="Right point cloud">
+              <div class="cloud-heading"><h3 id="cloud-label-b">SGT (ours)</h3><button class="fullscreen" type="button" data-panel="panel-b">Expand</button></div>
+              <div class="cloud-options">
+                <label for="depth-limit-b">Depth limit<select id="depth-limit-b"><option value="none">No clamp</option><option value="5">5 m</option><option value="10">10 m</option><option value="20">20 m</option><option value="50">50 m</option><option value="100">100 m</option></select></label>
+                <label for="resolution-b">Detail<select id="resolution-b" disabled><option value="preview" selected>Fast</option><option value="detail">Detailed</option></select></label>
+              </div>
+              <div class="cloud-stage" id="stage-b"><canvas id="canvas-b" tabindex="0" aria-label="Right 3D point cloud. Drag to rotate, right-drag to pan, scroll to zoom. Arrow keys rotate; plus and minus zoom."></canvas><div class="loading" id="loading-b" role="status">Loading interactive view…</div></div>
+              <button class="retry-detail" id="retry-detail-b" type="button" hidden>Retry detailed view</button>
+            </section>
+          </div>
+          <div class="interaction-bar"><p>Drag to rotate · Right-drag to pan · Scroll to zoom</p><label for="point-size">Point size<input id="point-size" type="range" min="1" max="4" step="0.25" value="1.5"><output id="point-size-value" for="point-size">1.5 px</output></label></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abstract" id="abstract" aria-labelledby="abstract-title">
+      <div class="section-wrap narrow">
+        <h2 id="abstract-title">Abstract</h2>
+        <p>Stereo Geometry Transformer (SGT) uses standard vision transformers to initialize and refine disparity from rectified stereo pairs. Horizontal feature warping provides geometric guidance during refinement. Dense matching features, recurrent states, and disparity predictions stay at the input resolution throughout.</p>
+        <p>Increasing the capacity of the refinement transformer improves accuracy more consistently than using finer tokens. The simplified mixture-of-Laplace (SMoL) loss stabilizes training as the model scales by improving the conditioning of uncertainty prediction. On the ETH3D test leaderboard, SGT reduces zero-shot Bad-1 error on non-occluded pixels from 0.26% to 0.15%, a relative reduction of 42.3% against MatchAttention.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap method-section" id="method" aria-labelledby="method-title">
+      <h2 id="method-title">Model Architecture</h2>
+      <figure class="paper-figure architecture"><button class="figure-button" data-enlarge="assets/figures/architecture.webp" data-title="SGT architecture" aria-label="Enlarge the architecture diagram"><img src="assets/figures/architecture.webp" alt="SGT architecture: shared Depth Anything V2 feature extraction, initial disparity classification, and four iterations of transformer refinement with right-feature warping and SMoL supervision." width="1482" height="621" loading="lazy"></button></figure>
+      <div class="method-columns"><article><h3>Full-resolution features</h3><p>A shared Depth Anything V2 encoder and DPT-style decoders recover dense matching features and the initial recurrent state.</p></article><article><h3>Disparity initialization</h3><p>A 12-block ViT-S predicts a distribution over 81 disparity centres. Its expectation initializes the dense disparity estimate.</p></article><article><h3>Iterative refinement</h3><p>A 24-block ViT-L refines disparity four times using horizontally warped right-view features, sharing parameters across updates.</p></article></div>
+    </section>
+
+    <section class="training-section" id="training" aria-labelledby="training-title">
+      <div class="section-wrap">
+        <h2 id="training-title">Training and Scaling</h2>
+        <figure class="paper-figure scaling-figure">
+          <button class="figure-button" data-enlarge="assets/figures/scaling.webp" data-title="Scaling analysis on ETH3D" aria-label="Enlarge the scaling analysis"><img src="assets/figures/scaling.webp" alt="ETH3D scaling analysis: more disparity intervals improve initialization, token count gives inconsistent final gains, while larger refinement models progressively lower final error." width="1488" height="411" loading="lazy"></button>
+          <figcaption>On ETH3D, finer disparity bins improve initialization. Larger refinement transformers produce the most consistent gains in final accuracy.</figcaption>
+        </figure>
+        <div class="smol-block">
+          <figure class="paper-figure"><button class="figure-button" data-enlarge="assets/figures/stability.webp" data-title="SMoL training stability" aria-label="Enlarge the training stability plot"><img src="assets/figures/stability.webp" alt="Training curves comparing MoL and SMoL: SMoL maintains stable convergence while the MoL run shows a late loss increase." width="948" height="660" loading="lazy"></button></figure>
+          <div><h3>Simplified Mixture-of-Laplace</h3><p>SMoL applies layer normalization before the uncertainty head predicts a relative mixture logit and a log scale. This preserves the mixture likelihood while stabilizing optimization.</p><p>SGT trains on approximately 9.35 million stereo pairs and then adapts to mixed resolutions. Zero-shot training excludes KITTI, ETH3D, and Middlebury.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="results-section" id="results" aria-labelledby="results-title"><div class="section-wrap">
+      <h2 id="results-title">Quantitative Comparison</h2>
+      <div class="result-tabs" role="tablist" aria-label="Evaluation protocol">
+        <button type="button" role="tab" id="tab-zero" aria-controls="results-zero" aria-selected="true" tabindex="0">Zero-shot</button>
+        <button type="button" role="tab" id="tab-test" aria-controls="results-test" aria-selected="false" tabindex="-1">Fine-tuned</button>
+        <button type="button" role="tab" id="tab-video" aria-controls="results-video" aria-selected="false" tabindex="-1">Video Stereo</button>
+        <button type="button" role="tab" id="tab-depth" aria-controls="results-depth" aria-selected="false" tabindex="-1">Metric Depth</button>
+      </div>
+      <div id="results-zero" role="tabpanel" aria-labelledby="tab-zero">
+        <h3>Zero-shot generalization</h3>
+        <p class="table-note">Whole-image inference with fixed weights, evaluated on all valid pixels in the public training splits. Error rates are percentages and lower is better.</p>
+        <div class="table-scroll" tabindex="0" aria-label="Scrollable zero-shot benchmark table"><table><caption class="sr-only">Zero-shot results from Table 1 of the paper. Error percentages; lower is better.</caption><thead><tr><th scope="col">Method</th><th scope="col">KITTI 2012<span>D1</span></th><th scope="col">KITTI 2015<span>D1</span></th><th scope="col">ETH3D<span>Bad-1</span></th><th scope="col">Middlebury Q<span>Bad-2</span></th><th scope="col">Middlebury H<span>Bad-2</span></th></tr></thead><tbody>
+          <tr><th scope="row">LAS2-L</th><td>2.57</td><td>3.38</td><td>2.24</td><td>9.30</td><td>11.87</td></tr>
+          <tr><th scope="row">MonSter++</th><td>2.94</td><td>3.25</td><td>1.08</td><td>4.18</td><td>3.78</td></tr>
+          <tr><th scope="row">BridgeDepth</th><td>2.86</td><td>3.34</td><td>1.23</td><td>3.52</td><td>6.35</td></tr>
+          <tr><th scope="row">PromptStereo</th><td>2.87</td><td>3.14</td><td>0.97</td><td>3.59</td><td>6.27</td></tr>
+          <tr><th scope="row">FoundationStereo</th><td>2.52</td><td><strong>2.83</strong></td><td>0.65</td><td>2.58</td><td>2.48</td></tr>
+          <tr><th scope="row">WAFT-Stereo</th><td>2.73</td><td>2.93</td><td>0.52</td><td>2.19</td><td>2.72</td></tr>
+          <tr class="ours-row"><th scope="row">SGT</th><td><strong>2.48</strong></td><td>2.93</td><td><strong>0.48</strong></td><td><strong>1.90</strong></td><td><strong>1.84</strong></td></tr>
+        </tbody></table></div><p class="table-note">Q and H denote quarter and half resolution. On Middlebury H, SGT reduces Bad-2 from 2.48% to 1.84% against FoundationStereo, a relative improvement of 25.8%.</p>
+        <h3 class="leaderboard-heading" id="eth3d-test-title">ETH3D test leaderboard</h3>
+        <p class="table-note">Zero-shot test-set results reported in Table 3 of the paper. Lower error rates are better.</p>
+        <div class="table-scroll" tabindex="0" aria-labelledby="eth3d-test-title">
+          <table>
+            <caption class="sr-only">ETH3D zero-shot test leaderboard error rates in percent</caption>
+            <colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+            <thead>
+              <tr>
+                <th rowspan="2" scope="col">Method</th>
+                <th colspan="3" scope="colgroup">Non-occluded pixels</th>
+                <th colspan="3" scope="colgroup">All valid pixels</th>
+              </tr>
+              <tr>
+                <th scope="col">Bad-0.5</th><th scope="col">Bad-1</th><th scope="col">Bad-2</th>
+                <th scope="col">Bad-0.5</th><th scope="col">Bad-1</th><th scope="col">Bad-2</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">FoundationStereo</th><td>2.31</td><td>1.52</td><td>0.66</td><td>2.80</td><td>1.96</td><td>1.07</td></tr>
+              <tr><th scope="row">WAFT-Stereo</th><td>0.89</td><td>0.28</td><td>0.07</td><td>0.97</td><td>0.31</td><td>0.07</td></tr>
+              <tr><th scope="row">MatchAttention</th><td>1.05</td><td>0.26</td><td>0.09</td><td>1.16</td><td>0.30</td><td>0.11</td></tr>
+              <tr class="ours-row"><th scope="row">SGT</th><td><strong>0.58</strong></td><td><strong>0.15</strong></td><td><strong>0.05</strong></td><td><strong>0.67</strong></td><td><strong>0.18</strong></td><td><strong>0.06</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div id="results-test" role="tabpanel" aria-labelledby="tab-test" hidden>
+        <p class="table-note">Test leaderboard results after benchmark-specific fine-tuning. Error rates are percentages over all valid pixels and lower is better.</p>
+        <div class="table-scroll" tabindex="0" aria-label="Scrollable test-set results"><table><caption class="sr-only">Selected fine-tuned test results from Tables 2 and 3 of the paper.</caption><thead><tr><th scope="col">Benchmark</th><th scope="col">Metric</th><th scope="col">Best listed baseline</th><th scope="col">Baseline</th><th scope="col">SGT</th></tr></thead><tbody>
+          <tr><th scope="row">KITTI 2012</th><td>Bad-3-All</td><td>WAFT-Stereo</td><td>0.95</td><td class="ours-value"><strong>0.85</strong></td></tr>
+          <tr><th scope="row">KITTI 2015</th><td>D1-All</td><td>WAFT-Stereo</td><td>1.28</td><td class="ours-value"><strong>1.27</strong></td></tr>
+          <tr><th scope="row">ETH3D</th><td>Bad-0.5-All</td><td>NBS</td><td>0.71</td><td class="ours-value"><strong>0.55</strong></td></tr>
+          <tr><th scope="row">Middlebury</th><td>Bad-4-All</td><td>S2M2-XL</td><td>1.63</td><td class="ours-value"><strong>1.59</strong></td></tr>
+        </tbody></table></div>
+      </div>
+      <div id="results-video" role="tabpanel" aria-labelledby="tab-video" hidden>
+        <p class="table-note">Test results on 20 Dynamic Replica sequences and 30 Infinigen SV sequences. TEPE measures temporal endpoint error, and T-Bad-1 is a percentage. Lower is better for all metrics.</p>
+        <div class="table-scroll" tabindex="0" aria-label="Scrollable video stereo results">
+          <table>
+            <caption class="sr-only">Video stereo results from Table 4 of the paper</caption>
+            <colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+            <thead>
+              <tr><th rowspan="2" scope="col">Method</th><th colspan="3" scope="colgroup">Dynamic Replica</th><th colspan="3" scope="colgroup">Infinigen SV</th></tr>
+              <tr><th scope="col">TEPE</th><th scope="col">T-Bad-1</th><th scope="col">EPE</th><th scope="col">TEPE</th><th scope="col">T-Bad-1</th><th scope="col">EPE</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">DynamicStereo</th><td>0.077</td><td>0.76</td><td>0.25</td><td>1.839</td><td>14.91</td><td>4.28</td></tr>
+              <tr><th scope="row">BiDAStereo</th><td>0.080</td><td>0.70</td><td>0.31</td><td>1.730</td><td>13.76</td><td>3.47</td></tr>
+              <tr><th scope="row">StereoAnyVideo</th><td>0.046</td><td>0.57</td><td>0.14</td><td>1.514</td><td>13.34</td><td>2.39</td></tr>
+              <tr class="ours-row"><th scope="row">SGT</th><td><strong>0.032</strong></td><td><strong>0.24</strong></td><td><strong>0.11</strong></td><td><strong>1.138</strong></td><td><strong>10.51</strong></td><td><strong>1.20</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div id="results-depth" role="tabpanel" aria-labelledby="tab-depth" hidden>
+        <p class="table-note">Stereo disparities are converted to metric depth using camera calibration. Lower AbsRel and RMSE (metres) are better, and higher δ<sub>1</sub> is better.</p>
+        <div class="table-scroll" tabindex="0" aria-label="Scrollable metric depth results">
+          <table>
+            <caption class="sr-only">Metric depth results from Table 5 of the paper</caption>
+            <colgroup span="1"></colgroup><colgroup span="3"></colgroup><colgroup span="3"></colgroup>
+            <thead>
+              <tr><th rowspan="2" scope="col">Method</th><th colspan="3" scope="colgroup">ETH3D</th><th colspan="3" scope="colgroup">Middlebury H</th></tr>
+              <tr><th scope="col">AbsRel</th><th scope="col">RMSE</th><th scope="col">δ<sub>1</sub></th><th scope="col">AbsRel</th><th scope="col">RMSE</th><th scope="col">δ<sub>1</sub></th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">DA3-Metric</th><td>0.214</td><td>1.499</td><td>0.631</td><td>0.230</td><td>0.630</td><td>0.733</td></tr>
+              <tr><th scope="row">VGGT</th><td>0.234</td><td>2.008</td><td>0.617</td><td>0.168</td><td>0.455</td><td>0.774</td></tr>
+              <tr><th scope="row">VGGT-Ω</th><td>0.138</td><td>1.288</td><td>0.784</td><td>0.338</td><td>0.894</td><td>0.441</td></tr>
+              <tr><th scope="row">FoundationStereo</th><td><strong>0.028</strong></td><td>0.799</td><td>0.995</td><td><strong>0.003</strong></td><td>0.055</td><td><strong>0.998</strong></td></tr>
+              <tr><th scope="row">WAFT-Stereo</th><td>0.031</td><td>0.835</td><td><strong>0.996</strong></td><td>0.004</td><td>0.054</td><td><strong>0.998</strong></td></tr>
+              <tr class="ours-row"><th scope="row">SGT</th><td>0.031</td><td><strong>0.777</strong></td><td><strong>0.996</strong></td><td><strong>0.003</strong></td><td><strong>0.052</strong></td><td><strong>0.998</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div></section>
+
+    <section class="citation-section section-wrap narrow" id="citation" aria-labelledby="citation-title"><h2 id="citation-title">BibTeX</h2><div class="citation-box"><button id="copy-citation" type="button">Copy BibTeX</button><pre><code id="bibtex">@misc{jing2026stereogeometrytransformer,
+  title  = {Stereo Geometry Transformer},
+  author = {Junpeng Jing and Yihan Wang and Zhelun Shen and
+            Rolandos Alexandros Potamias and Stefanos Zafeiriou and
+            Jiankang Deng},
+  year   = {2026},
+  note   = {Manuscript},
+  url    = {https://tomtomtommi.github.io/SGT/}
+}</code></pre></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p></section>
+  </main>
+  <footer class="page-footer">
+    <div class="section-wrap narrow">
+      <h2>Contact</h2>
+      <p>For questions, contact Junpeng Jing at <a href="mailto:j.jing23@imperial.ac.uk">j.jing23@imperial.ac.uk</a>.</p>
+      <p class="credits">Page design inspired by <a href="https://tomtomtommi.github.io/LiteAnyStereoV2/">Lite Any Stereo V2</a> and <a href="https://nerfies.github.io/">Nerfies</a>.</p>
+    </div>
+  </footer>
+  <dialog id="figure-dialog" aria-labelledby="figure-dialog-title"><div class="dialog-top"><h2 id="figure-dialog-title"></h2><button id="close-figure" type="button">Close</button></div><img id="figure-dialog-image" alt=""></dialog>
+  <script defer src="assets/js/site.js?v=8"></script>
+</body>
+</html>

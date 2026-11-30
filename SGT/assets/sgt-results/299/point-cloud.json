@@ -1,0 +1,51 @@
+{
+  "format": "depth-grid-f32-v1",
+  "K": [
+    [
+      534.315,
+      0.0,
+      635.425
+    ],
+    [
+      0.0,
+      534.395,
+      364.17
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "depth_step_m": 1,
+  "scene_max_depth_m": 1.0931391716003418,
+  "camera_target_depth_m": 0.4997843548385655,
+  "tiers": {
+    "preview": {
+      "width": 214,
+      "height": 120,
+      "stride": 6,
+      "colors": "assets/sgt-results/299/web/preview_colors.bin.gz"
+    },
+    "detail": {
+      "width": 427,
+      "height": 240,
+      "stride": 3,
+      "colors": "assets/sgt-results/299/web/detail_colors.bin.gz"
+    }
+  },
+  "models": {
+    "ours": {
+      "tiers": {
+        "preview": {
+          "depth": "assets/sgt-results/299/web/preview_depth.bin.gz",
+          "points": 21745
+        },
+        "detail": {
+          "depth": "assets/sgt-results/299/web/detail_depth.bin.gz",
+          "points": 86864
+        }
+      }
+    }
+  }
+}

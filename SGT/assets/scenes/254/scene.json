@@ -1,0 +1,184 @@
+{
+  "number": 254,
+  "scene": "demo_Explorer_HD2K_SN28883284_19-57-45",
+  "subject": "Meeting room screen",
+  "K": [
+    [
+      1068.63,
+      0.0,
+      1097.85
+    ],
+    [
+      0.0,
+      1068.79,
+      632.34
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "baseline_m": 0.120134,
+  "native_image_size": [
+    2208,
+    1242
+  ],
+  "calibration_source": "LiteStereo/liteanystereo/run_demo.py",
+  "calibration_basis": "User confirmed same stereo camera as LiteAnyStereo demo",
+  "calibration_sha256": "13ec71d31ac60550ad4ea81019b7cf3b8a7adbf729a3bc98ee798baeece65bfa",
+  "left_image_sha256": "66e4ec86d99ad2003f029358c46866123ea79012611c36f38fb25c441cb12d49",
+  "format": "depth-grid-f32-v1",
+  "depth_step_m": 1,
+  "maximum_depth_m": null,
+  "filters": "Finite positive disparity/depth and 0<=u-disparity<width. No stored maximum depth cutoff.",
+  "coordinate_system": "x right, y down, z forward; metres",
+  "display_max_px": 164.18374633789062,
+  "tiers": {
+    "preview": {
+      "stride": 6,
+      "height": 207,
+      "width": 368,
+      "colors": "assets/scenes/254/rgb-preview.b56097a0800a.rgb.gz"
+    },
+    "detail": {
+      "stride": 3,
+      "height": 414,
+      "width": 736,
+      "colors": "assets/scenes/254/rgb-detail.14ca9e74a168.rgb.gz"
+    }
+  },
+  "models": {
+    "ours": {
+      "points": 2684531,
+      "disparity_sha256": "c3347f534fc39b908d1085d2a35ea9154083344b6c89ee794236b28df1afa64f",
+      "tiers": {
+        "preview": {
+          "points": 74520,
+          "depth": "assets/scenes/254/ours-preview.51e26ce2bf00.depth.gz"
+        },
+        "detail": {
+          "points": 298112,
+          "depth": "assets/scenes/254/ours-detail.22a0939b8d2c.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.878614068031311,
+        3.417107343673706
+      ],
+      "denoising_statistics": {
+        "input_points": 298112,
+        "locally_supported_points": 297781,
+        "retained_points": 286383,
+        "normalized_distance_cutoff": 2.8286426775431615
+      }
+    },
+    "foundation": {
+      "points": 2685659,
+      "disparity_sha256": "8791526d438f9fde06ec4b43ad149908320a1e9b167f8d8b97b64e41cfa1c346",
+      "tiers": {
+        "preview": {
+          "points": 74520,
+          "depth": "assets/scenes/254/foundation-preview.9c730aebc8aa.depth.gz"
+        },
+        "detail": {
+          "points": 298239,
+          "depth": "assets/scenes/254/foundation-detail.d930f411366a.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.9435631632804871,
+        3.6328787803649902
+      ],
+      "denoising_statistics": {
+        "input_points": 298239,
+        "locally_supported_points": 297905,
+        "retained_points": 290048,
+        "normalized_distance_cutoff": 2.757036286640561
+      }
+    },
+    "waft": {
+      "points": 2681153,
+      "disparity_sha256": "d1268ef0b0cda2f42ce164f32d0e13bdb28971e89dd6390f3d16845dfa9e94d8",
+      "tiers": {
+        "preview": {
+          "points": 74456,
+          "depth": "assets/scenes/254/waft-preview.63ccb2040883.depth.gz"
+        },
+        "detail": {
+          "points": 297845,
+          "depth": "assets/scenes/254/waft-detail.b3218f5dc5b4.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.6662397980690002,
+        3.633500099182129
+      ],
+      "denoising_statistics": {
+        "input_points": 297845,
+        "locally_supported_points": 296308,
+        "retained_points": 283024,
+        "normalized_distance_cutoff": 3.8638920000705115
+      }
+    },
+    "prompt": {
+      "points": 2684205,
+      "disparity_sha256": "6ffd181bacc1ff2dc85e0275dfe5fc41f87713a07208b30769c9b0caedce79ea",
+      "tiers": {
+        "preview": {
+          "points": 74520,
+          "depth": "assets/scenes/254/prompt-preview.f063f475036f.depth.gz"
+        },
+        "detail": {
+          "points": 298105,
+          "depth": "assets/scenes/254/prompt-detail.9b6abd667223.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        1.0665160417556763,
+        3.6358489990234375
+      ],
+      "denoising_statistics": {
+        "input_points": 298105,
+        "locally_supported_points": 297263,
+        "retained_points": 285824,
+        "normalized_distance_cutoff": 2.7771119553601156
+      }
+    },
+    "monsterpp": {
+      "points": 2683516,
+      "disparity_sha256": "8e1a46314b8ddd2938bafb513ef97da6c660a4530af1b6fa1e89b521671dbfde",
+      "tiers": {
+        "preview": {
+          "points": 74504,
+          "depth": "assets/scenes/254/monsterpp-preview.bcc80f8acd30.depth.gz"
+        },
+        "detail": {
+          "points": 298093,
+          "depth": "assets/scenes/254/monsterpp-detail.f95a284ab72d.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.7872971892356873,
+        3.7654495239257812
+      ],
+      "denoising_statistics": {
+        "input_points": 298093,
+        "locally_supported_points": 297361,
+        "retained_points": 283466,
+        "normalized_distance_cutoff": 3.0674076793763736
+      }
+    }
+  },
+  "images": {
+    "ours": "assets/scenes/254/ours.893b7537d8f9.webp",
+    "foundation": "assets/scenes/254/foundation.cfb248ee35b9.webp",
+    "waft": "assets/scenes/254/waft.807678549a28.webp",
+    "prompt": "assets/scenes/254/prompt.6d90d74ae170.webp",
+    "monsterpp": "assets/scenes/254/monsterpp.e1d164dab33e.webp",
+    "input": "assets/scenes/254/input.bca82402b0b4.webp",
+    "right": "assets/scenes/254/right.7ac30f850ade.webp"
+  },
+  "camera_target_depth_m": 2.975603307082652,
+  "scene_max_depth_m": 3.7654495239257812
+}

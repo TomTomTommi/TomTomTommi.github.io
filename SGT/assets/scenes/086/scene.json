@@ -1,0 +1,184 @@
+{
+  "number": 86,
+  "scene": "indoor2_video085_000047",
+  "subject": "Office corridor",
+  "K": [
+    [
+      1068.63,
+      0.0,
+      1097.85
+    ],
+    [
+      0.0,
+      1068.79,
+      632.34
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "baseline_m": 0.120134,
+  "native_image_size": [
+    2208,
+    1242
+  ],
+  "calibration_source": "LiteStereo/liteanystereo/run_demo.py",
+  "calibration_basis": "User confirmed same stereo camera as LiteAnyStereo demo",
+  "calibration_sha256": "13ec71d31ac60550ad4ea81019b7cf3b8a7adbf729a3bc98ee798baeece65bfa",
+  "left_image_sha256": "c69726b8080a5ebadb4ed934b71636feef453ad7898a720cd17bb8a85b379da7",
+  "format": "depth-grid-f32-v1",
+  "depth_step_m": 1,
+  "maximum_depth_m": null,
+  "filters": "Finite positive disparity/depth and 0<=u-disparity<width. No stored maximum depth cutoff.",
+  "coordinate_system": "x right, y down, z forward; metres",
+  "display_max_px": 249.51898193359375,
+  "tiers": {
+    "preview": {
+      "stride": 6,
+      "height": 207,
+      "width": 368,
+      "colors": "assets/scenes/086/rgb-preview.7e89ca411586.rgb.gz"
+    },
+    "detail": {
+      "stride": 3,
+      "height": 414,
+      "width": 736,
+      "colors": "assets/scenes/086/rgb-detail.e517404a4a53.rgb.gz"
+    }
+  },
+  "models": {
+    "ours": {
+      "points": 2474854,
+      "disparity_sha256": "69531107cd60b39c0df81d5caccb7488f50949e087e7612ad98b515b69598ca1",
+      "tiers": {
+        "preview": {
+          "points": 68658,
+          "depth": "assets/scenes/086/ours-preview.ad37dd4e9773.depth.gz"
+        },
+        "detail": {
+          "points": 274856,
+          "depth": "assets/scenes/086/ours-detail.bd136983e37d.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.5706413388252258,
+        1386.75341796875
+      ],
+      "denoising_statistics": {
+        "input_points": 274856,
+        "locally_supported_points": 274756,
+        "retained_points": 262411,
+        "normalized_distance_cutoff": 3.501900218066328
+      }
+    },
+    "foundation": {
+      "points": 2476067,
+      "disparity_sha256": "0b0a829b0cc399b7d1e306d00718f39627b73cc10e0572856bab9bb5148e3e34",
+      "tiers": {
+        "preview": {
+          "points": 68683,
+          "depth": "assets/scenes/086/foundation-preview.f91539983c45.depth.gz"
+        },
+        "detail": {
+          "points": 274997,
+          "depth": "assets/scenes/086/foundation-detail.f1d1f95ae0d8.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.3037662208080292,
+        119.67830657958984
+      ],
+      "denoising_statistics": {
+        "input_points": 274997,
+        "locally_supported_points": 274585,
+        "retained_points": 263730,
+        "normalized_distance_cutoff": 3.879159363675866
+      }
+    },
+    "waft": {
+      "points": 2475853,
+      "disparity_sha256": "bf32cc305c905523d6bd4a49f1a78e70c17684cf122bcbbcb240f14e53746c50",
+      "tiers": {
+        "preview": {
+          "points": 68686,
+          "depth": "assets/scenes/086/waft-preview.858e97ca48e8.depth.gz"
+        },
+        "detail": {
+          "points": 274954,
+          "depth": "assets/scenes/086/waft-detail.1c0f02d837fa.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.5756933093070984,
+        15.50351333618164
+      ],
+      "denoising_statistics": {
+        "input_points": 274954,
+        "locally_supported_points": 274620,
+        "retained_points": 264029,
+        "normalized_distance_cutoff": 3.756238960122897
+      }
+    },
+    "prompt": {
+      "points": 2509856,
+      "disparity_sha256": "32a1a40b0e32e63d625162947ffc5f9ba483b751e0b4d0eacfe43eb54dfea0fc",
+      "tiers": {
+        "preview": {
+          "points": 69624,
+          "depth": "assets/scenes/086/prompt-preview.7d9129482f2a.depth.gz"
+        },
+        "detail": {
+          "points": 278729,
+          "depth": "assets/scenes/086/prompt-detail.6d7d58ea9996.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.6695749759674072,
+        15.280536651611328
+      ],
+      "denoising_statistics": {
+        "input_points": 278729,
+        "locally_supported_points": 278156,
+        "retained_points": 268051,
+        "normalized_distance_cutoff": 3.7860557898941036
+      }
+    },
+    "monsterpp": {
+      "points": 2476771,
+      "disparity_sha256": "1557cba07eead6e40ac8ab178821a336792dec456b648e624b40194248199641",
+      "tiers": {
+        "preview": {
+          "points": 68710,
+          "depth": "assets/scenes/086/monsterpp-preview.256588de4e3f.depth.gz"
+        },
+        "detail": {
+          "points": 275039,
+          "depth": "assets/scenes/086/monsterpp-detail.3b351e5aa5e7.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.5551866292953491,
+        16.660066604614258
+      ],
+      "denoising_statistics": {
+        "input_points": 275039,
+        "locally_supported_points": 273663,
+        "retained_points": 262036,
+        "normalized_distance_cutoff": 4.050246554578884
+      }
+    }
+  },
+  "images": {
+    "ours": "assets/scenes/086/ours.44bbba8368b8.webp",
+    "foundation": "assets/scenes/086/foundation.f196f2ad7a14.webp",
+    "waft": "assets/scenes/086/waft.19d25cf44658.webp",
+    "prompt": "assets/scenes/086/prompt.f9eb3a6aea0d.webp",
+    "monsterpp": "assets/scenes/086/monsterpp.580780394300.webp",
+    "input": "assets/scenes/086/input.49d732f39ea1.webp",
+    "right": "assets/scenes/086/right.1551c527b9a8.webp"
+  },
+  "camera_target_depth_m": 1.7722780515889467,
+  "scene_max_depth_m": 1386.75341796875
+}

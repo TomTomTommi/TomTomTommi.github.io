@@ -1,0 +1,357 @@
+{
+  "title": "SGT real-world comparisons",
+  "label": "17 SELECTED SCENES",
+  "models": {
+    "ours": "SGT (ours)",
+    "foundation": "FoundationStereo",
+    "waft": "WAFT-Stereo",
+    "prompt": "PromptStereo",
+    "monsterpp": "MonSter++"
+  },
+  "default_scene": 100,
+  "scenes": [
+    {
+      "number": 28,
+      "scene": "indoor2_video027_000075",
+      "subject": "Desk and power strip",
+      "group": "indoor2",
+      "input": "assets/scenes/028/input.f5a6fb736159.webp",
+      "right": "assets/scenes/028/right.c861ef8ece15.webp",
+      "images": {
+        "ours": "assets/scenes/028/ours.e594a737f8e8.webp",
+        "foundation": "assets/scenes/028/foundation.e24c25e8680e.webp",
+        "waft": "assets/scenes/028/waft.b740056f96f8.webp",
+        "prompt": "assets/scenes/028/prompt.b59f7f22fa19.webp",
+        "monsterpp": "assets/scenes/028/monsterpp.4ae21d49c6e1.webp",
+        "input": "assets/scenes/028/input.f5a6fb736159.webp",
+        "right": "assets/scenes/028/right.c861ef8ece15.webp"
+      },
+      "thumbnail": "assets/scenes/028/thumbnail.cc44f91e62ad.webp",
+      "metadata": "assets/scenes/028/scene.json",
+      "display_max_px": 253.80203247070312
+    },
+    {
+      "number": 69,
+      "scene": "indoor2_video068_000200",
+      "subject": "Indoor plant",
+      "group": "indoor2",
+      "input": "assets/scenes/069/input.e7c36f83dc69.webp",
+      "right": "assets/scenes/069/right.94dbc77d22c3.webp",
+      "images": {
+        "ours": "assets/scenes/069/ours.5f4eb17a9f56.webp",
+        "foundation": "assets/scenes/069/foundation.8ce37b0448a6.webp",
+        "waft": "assets/scenes/069/waft.315faf17dfec.webp",
+        "prompt": "assets/scenes/069/prompt.1a0688f6591a.webp",
+        "monsterpp": "assets/scenes/069/monsterpp.3aefa11a9b06.webp",
+        "input": "assets/scenes/069/input.e7c36f83dc69.webp",
+        "right": "assets/scenes/069/right.94dbc77d22c3.webp"
+      },
+      "thumbnail": "assets/scenes/069/thumbnail.12f323359db5.webp",
+      "metadata": "assets/scenes/069/scene.json",
+      "display_max_px": 206.77674865722656
+    },
+    {
+      "number": 82,
+      "scene": "indoor2_video081_000057",
+      "subject": "Building corridor",
+      "group": "indoor2",
+      "input": "assets/scenes/082/input.33f4ccc3e4c3.webp",
+      "right": "assets/scenes/082/right.86ff541d3737.webp",
+      "images": {
+        "ours": "assets/scenes/082/ours.a0450fc555fa.webp",
+        "foundation": "assets/scenes/082/foundation.2d936e50a7a3.webp",
+        "waft": "assets/scenes/082/waft.63b3b3a5c954.webp",
+        "prompt": "assets/scenes/082/prompt.dcddc552e494.webp",
+        "monsterpp": "assets/scenes/082/monsterpp.e59c7e728596.webp",
+        "input": "assets/scenes/082/input.33f4ccc3e4c3.webp",
+        "right": "assets/scenes/082/right.86ff541d3737.webp"
+      },
+      "thumbnail": "assets/scenes/082/thumbnail.233e5fd7b2ed.webp",
+      "metadata": "assets/scenes/082/scene.json",
+      "display_max_px": 152.18951416015625
+    },
+    {
+      "number": 86,
+      "scene": "indoor2_video085_000047",
+      "subject": "Office corridor",
+      "group": "indoor2",
+      "input": "assets/scenes/086/input.49d732f39ea1.webp",
+      "right": "assets/scenes/086/right.1551c527b9a8.webp",
+      "images": {
+        "ours": "assets/scenes/086/ours.44bbba8368b8.webp",
+        "foundation": "assets/scenes/086/foundation.f196f2ad7a14.webp",
+        "waft": "assets/scenes/086/waft.19d25cf44658.webp",
+        "prompt": "assets/scenes/086/prompt.f9eb3a6aea0d.webp",
+        "monsterpp": "assets/scenes/086/monsterpp.580780394300.webp",
+        "input": "assets/scenes/086/input.49d732f39ea1.webp",
+        "right": "assets/scenes/086/right.1551c527b9a8.webp"
+      },
+      "thumbnail": "assets/scenes/086/thumbnail.2da79e1cc044.webp",
+      "metadata": "assets/scenes/086/scene.json",
+      "display_max_px": 249.51898193359375
+    },
+    {
+      "number": 100,
+      "scene": "indoor2_video099_000094",
+      "subject": "Potted plants",
+      "group": "indoor2",
+      "input": "assets/scenes/100/input.5289a92db632.webp",
+      "right": "assets/scenes/100/right.5355cbd44ad9.webp",
+      "images": {
+        "ours": "assets/scenes/100/ours.0d1b912a38be.webp",
+        "foundation": "assets/scenes/100/foundation.a5b115d10c37.webp",
+        "waft": "assets/scenes/100/waft.bdc5ad6391d2.webp",
+        "prompt": "assets/scenes/100/prompt.1ee6c6c116e2.webp",
+        "monsterpp": "assets/scenes/100/monsterpp.6749a7630ba5.webp",
+        "input": "assets/scenes/100/input.5289a92db632.webp",
+        "right": "assets/scenes/100/right.5355cbd44ad9.webp"
+      },
+      "thumbnail": "assets/scenes/100/thumbnail.35ea9b934daf.webp",
+      "metadata": "assets/scenes/100/scene.json",
+      "display_max_px": 169.16751098632812
+    },
+    {
+      "number": 158,
+      "scene": "demo_Explorer_HD2K_SN28883284_16-05-54",
+      "subject": "Scaffolded tower",
+      "group": "legacy-demo",
+      "input": "assets/scenes/158/input.7f752474a516.webp",
+      "right": "assets/scenes/158/right.6dcfe422b954.webp",
+      "images": {
+        "ours": "assets/scenes/158/ours.f608a9842cf4.webp",
+        "foundation": "assets/scenes/158/foundation.25dd3980b396.webp",
+        "waft": "assets/scenes/158/waft.efb03c0c4f11.webp",
+        "prompt": "assets/scenes/158/prompt.9d8dcac18e5e.webp",
+        "monsterpp": "assets/scenes/158/monsterpp.fb727937301e.webp",
+        "input": "assets/scenes/158/input.7f752474a516.webp",
+        "right": "assets/scenes/158/right.6dcfe422b954.webp"
+      },
+      "thumbnail": "assets/scenes/158/thumbnail.904e4f99a481.webp",
+      "metadata": "assets/scenes/158/scene.json",
+      "display_max_px": 190.79971313476562
+    },
+    {
+      "number": 160,
+      "scene": "demo_Explorer_HD2K_SN28883284_16-06-41",
+      "subject": "Recycling bins",
+      "group": "legacy-demo",
+      "input": "assets/scenes/160/input.3d0afa176b24.webp",
+      "right": "assets/scenes/160/right.e287d7e773ed.webp",
+      "images": {
+        "ours": "assets/scenes/160/ours.52b45b15d4ee.webp",
+        "foundation": "assets/scenes/160/foundation.4a62cf2a35d6.webp",
+        "waft": "assets/scenes/160/waft.0c214e33646d.webp",
+        "prompt": "assets/scenes/160/prompt.efcd006ca1a8.webp",
+        "monsterpp": "assets/scenes/160/monsterpp.fe2fc58c9584.webp",
+        "input": "assets/scenes/160/input.3d0afa176b24.webp",
+        "right": "assets/scenes/160/right.e287d7e773ed.webp"
+      },
+      "thumbnail": "assets/scenes/160/thumbnail.71e53ea9ae72.webp",
+      "metadata": "assets/scenes/160/scene.json",
+      "display_max_px": 75.53439331054688
+    },
+    {
+      "number": 169,
+      "scene": "demo_Explorer_HD2K_SN28883284_16-08-53",
+      "subject": "Bench and railings",
+      "group": "legacy-demo",
+      "input": "assets/scenes/169/input.c0bb9ab14ccc.webp",
+      "right": "assets/scenes/169/right.1285fc256b7c.webp",
+      "images": {
+        "ours": "assets/scenes/169/ours.ed49168eabd3.webp",
+        "foundation": "assets/scenes/169/foundation.c26a599ee5d9.webp",
+        "waft": "assets/scenes/169/waft.5292aca4b44d.webp",
+        "prompt": "assets/scenes/169/prompt.c2d7226718ca.webp",
+        "monsterpp": "assets/scenes/169/monsterpp.3a114da58042.webp",
+        "input": "assets/scenes/169/input.c0bb9ab14ccc.webp",
+        "right": "assets/scenes/169/right.1285fc256b7c.webp"
+      },
+      "thumbnail": "assets/scenes/169/thumbnail.4db228d2be54.webp",
+      "metadata": "assets/scenes/169/scene.json",
+      "display_max_px": 137.00381469726562
+    },
+    {
+      "number": 170,
+      "scene": "demo_Explorer_HD2K_SN28883284_16-09-20",
+      "subject": "Motorcycle",
+      "group": "legacy-demo",
+      "input": "assets/scenes/170/input.df4c9c1b1e1b.webp",
+      "right": "assets/scenes/170/right.f96ed294c897.webp",
+      "images": {
+        "ours": "assets/scenes/170/ours.c82c65b73b66.webp",
+        "foundation": "assets/scenes/170/foundation.67af51d0d126.webp",
+        "waft": "assets/scenes/170/waft.3c84a3627ec6.webp",
+        "prompt": "assets/scenes/170/prompt.763958821d2f.webp",
+        "monsterpp": "assets/scenes/170/monsterpp.4f22e90d6d8f.webp",
+        "input": "assets/scenes/170/input.df4c9c1b1e1b.webp",
+        "right": "assets/scenes/170/right.f96ed294c897.webp"
+      },
+      "thumbnail": "assets/scenes/170/thumbnail.49cafb291f18.webp",
+      "metadata": "assets/scenes/170/scene.json",
+      "display_max_px": 121.53244018554688
+    },
+    {
+      "number": 191,
+      "scene": "demo_Explorer_HD2K_SN28883284_16-16-34",
+      "subject": "Street and pavement",
+      "group": "legacy-demo",
+      "input": "assets/scenes/191/input.8c4a6ee667e6.webp",
+      "right": "assets/scenes/191/right.147afb9ac20b.webp",
+      "images": {
+        "ours": "assets/scenes/191/ours.7f7f100e404a.webp",
+        "foundation": "assets/scenes/191/foundation.ffbbc9db5308.webp",
+        "waft": "assets/scenes/191/waft.151780623d6b.webp",
+        "prompt": "assets/scenes/191/prompt.774e262f338f.webp",
+        "monsterpp": "assets/scenes/191/monsterpp.1779763f808e.webp",
+        "input": "assets/scenes/191/input.8c4a6ee667e6.webp",
+        "right": "assets/scenes/191/right.147afb9ac20b.webp"
+      },
+      "thumbnail": "assets/scenes/191/thumbnail.e77f20f63026.webp",
+      "metadata": "assets/scenes/191/scene.json",
+      "display_max_px": 155.48236083984375
+    },
+    {
+      "number": 215,
+      "scene": "demo_Explorer_HD2K_SN28883284_16-22-30",
+      "subject": "Street corner",
+      "group": "legacy-demo",
+      "input": "assets/scenes/215/input.03a07484865b.webp",
+      "right": "assets/scenes/215/right.88b5d635d6ae.webp",
+      "images": {
+        "ours": "assets/scenes/215/ours.5cf0bd0140a8.webp",
+        "foundation": "assets/scenes/215/foundation.814f9fd17012.webp",
+        "waft": "assets/scenes/215/waft.39fe4ee29ebb.webp",
+        "prompt": "assets/scenes/215/prompt.3d4ed2dbdc70.webp",
+        "monsterpp": "assets/scenes/215/monsterpp.9557c197a31b.webp",
+        "input": "assets/scenes/215/input.03a07484865b.webp",
+        "right": "assets/scenes/215/right.88b5d635d6ae.webp"
+      },
+      "thumbnail": "assets/scenes/215/thumbnail.c90fd91d5934.webp",
+      "metadata": "assets/scenes/215/scene.json",
+      "display_max_px": 116.59050750732422
+    },
+    {
+      "number": 238,
+      "scene": "demo_Explorer_HD2K_SN28883284_16-29-03",
+      "subject": "Pedestrians",
+      "group": "legacy-demo",
+      "input": "assets/scenes/238/input.93014e1d72f0.webp",
+      "right": "assets/scenes/238/right.58c1d7812147.webp",
+      "images": {
+        "ours": "assets/scenes/238/ours.94b248fe8312.webp",
+        "foundation": "assets/scenes/238/foundation.d06580f268ac.webp",
+        "waft": "assets/scenes/238/waft.fbfc946d6470.webp",
+        "prompt": "assets/scenes/238/prompt.7bf1498e0f9c.webp",
+        "monsterpp": "assets/scenes/238/monsterpp.a7dce1f91a93.webp",
+        "input": "assets/scenes/238/input.93014e1d72f0.webp",
+        "right": "assets/scenes/238/right.58c1d7812147.webp"
+      },
+      "thumbnail": "assets/scenes/238/thumbnail.b40be418bb3b.webp",
+      "metadata": "assets/scenes/238/scene.json",
+      "display_max_px": 83.12065124511719
+    },
+    {
+      "number": 250,
+      "scene": "demo_Explorer_HD2K_SN28883284_19-55-51",
+      "subject": "Meeting room",
+      "group": "legacy-demo",
+      "input": "assets/scenes/250/input.0219326f8609.webp",
+      "right": "assets/scenes/250/right.9e49203bba71.webp",
+      "images": {
+        "ours": "assets/scenes/250/ours.aca78bbb431f.webp",
+        "foundation": "assets/scenes/250/foundation.66e22e92cc1c.webp",
+        "waft": "assets/scenes/250/waft.0479f84a96a4.webp",
+        "prompt": "assets/scenes/250/prompt.73c5f410267d.webp",
+        "monsterpp": "assets/scenes/250/monsterpp.72f77111d743.webp",
+        "input": "assets/scenes/250/input.0219326f8609.webp",
+        "right": "assets/scenes/250/right.9e49203bba71.webp"
+      },
+      "thumbnail": "assets/scenes/250/thumbnail.332d84a1797d.webp",
+      "metadata": "assets/scenes/250/scene.json",
+      "display_max_px": 144.56838989257812
+    },
+    {
+      "number": 254,
+      "scene": "demo_Explorer_HD2K_SN28883284_19-57-45",
+      "subject": "Meeting room screen",
+      "group": "legacy-demo",
+      "input": "assets/scenes/254/input.bca82402b0b4.webp",
+      "right": "assets/scenes/254/right.7ac30f850ade.webp",
+      "images": {
+        "ours": "assets/scenes/254/ours.893b7537d8f9.webp",
+        "foundation": "assets/scenes/254/foundation.cfb248ee35b9.webp",
+        "waft": "assets/scenes/254/waft.807678549a28.webp",
+        "prompt": "assets/scenes/254/prompt.6d90d74ae170.webp",
+        "monsterpp": "assets/scenes/254/monsterpp.e1d164dab33e.webp",
+        "input": "assets/scenes/254/input.bca82402b0b4.webp",
+        "right": "assets/scenes/254/right.7ac30f850ade.webp"
+      },
+      "thumbnail": "assets/scenes/254/thumbnail.7aac252b00f0.webp",
+      "metadata": "assets/scenes/254/scene.json",
+      "display_max_px": 164.18374633789062
+    },
+    {
+      "number": 296,
+      "scene": "demo_Explorer_HD720_SN28883284_15-55-00",
+      "subject": "Kitchen appliances",
+      "group": "legacy-demo",
+      "input": "assets/scenes/296/input.ee2aaa7b6728.webp",
+      "right": "assets/scenes/296/right.4a974f7f024a.webp",
+      "images": {
+        "ours": "assets/scenes/296/ours.48027996e0a4.webp",
+        "foundation": "assets/scenes/296/foundation.d4bf9a9a7a2d.webp",
+        "waft": "assets/scenes/296/waft.187679f851d7.webp",
+        "prompt": "assets/scenes/296/prompt.37b2e6ec095e.webp",
+        "monsterpp": "assets/scenes/296/monsterpp.84aca8687e28.webp",
+        "input": "assets/scenes/296/input.ee2aaa7b6728.webp",
+        "right": "assets/scenes/296/right.4a974f7f024a.webp"
+      },
+      "thumbnail": "assets/scenes/296/thumbnail.d5f4f3642a4a.webp",
+      "metadata": "assets/scenes/296/scene.json",
+      "display_max_px": 131.21449279785156
+    },
+    {
+      "number": 1,
+      "scene": "indoor2_video000_000072",
+      "subject": "Office chair",
+      "group": "indoor2",
+      "input": "assets/scenes/001/input.fec6ceea5a39.webp",
+      "right": "assets/scenes/001/right.0e50ec131d43.webp",
+      "images": {
+        "ours": "assets/scenes/001/ours.e189c501dda9.webp",
+        "foundation": "assets/scenes/001/foundation.2fc9fa938c60.webp",
+        "waft": "assets/scenes/001/waft.8d1298c6a426.webp",
+        "prompt": "assets/scenes/001/prompt.7d22b64d6ea2.webp",
+        "monsterpp": "assets/scenes/001/monsterpp.cdbc25af055b.webp",
+        "input": "assets/scenes/001/input.fec6ceea5a39.webp",
+        "right": "assets/scenes/001/right.0e50ec131d43.webp"
+      },
+      "thumbnail": "assets/scenes/001/thumbnail.828a8248761e.webp",
+      "metadata": "assets/scenes/001/scene.json",
+      "display_max_px": 439.9486389160156
+    },
+    {
+      "number": 3,
+      "scene": "indoor2_video002_000086",
+      "subject": "Desk objects",
+      "group": "indoor2",
+      "input": "assets/scenes/003/input.c88afd59b70c.webp",
+      "right": "assets/scenes/003/right.9f8bb7bbe7e5.webp",
+      "images": {
+        "ours": "assets/scenes/003/ours.581d2ecac875.webp",
+        "foundation": "assets/scenes/003/foundation.2463708ea858.webp",
+        "waft": "assets/scenes/003/waft.253240e7e141.webp",
+        "prompt": "assets/scenes/003/prompt.e32c3d94f688.webp",
+        "monsterpp": "assets/scenes/003/monsterpp.47ec4c5f6502.webp",
+        "input": "assets/scenes/003/input.c88afd59b70c.webp",
+        "right": "assets/scenes/003/right.9f8bb7bbe7e5.webp"
+      },
+      "thumbnail": "assets/scenes/003/thumbnail.131a15b02aaa.webp",
+      "metadata": "assets/scenes/003/scene.json",
+      "display_max_px": 599.1437377929688
+    }
+  ],
+  "format": "depth-grid-f32-v1",
+  "compression": "gzip files; decompress in the browser before reading buffers",
+  "note": "Original sample IDs are retained. Shared disparity colour limits within each scene. Web point clouds sample every third pixel; a stride-six preview loads first. No maximum depth is removed from the stored grids."
+}

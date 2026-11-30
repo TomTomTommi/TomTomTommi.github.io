@@ -1,0 +1,184 @@
+{
+  "number": 1,
+  "scene": "indoor2_video000_000072",
+  "subject": "Office chair",
+  "K": [
+    [
+      1068.63,
+      0.0,
+      1097.85
+    ],
+    [
+      0.0,
+      1068.79,
+      632.34
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "baseline_m": 0.120134,
+  "native_image_size": [
+    2208,
+    1242
+  ],
+  "calibration_source": "LiteStereo/liteanystereo/run_demo.py",
+  "calibration_basis": "User confirmed same stereo camera as LiteAnyStereo demo",
+  "calibration_sha256": "13ec71d31ac60550ad4ea81019b7cf3b8a7adbf729a3bc98ee798baeece65bfa",
+  "left_image_sha256": "e2def8667e49ecb46da32ac5b6af204f6cef5e4ad03726d0d5e704d6e8f94192",
+  "format": "depth-grid-f32-v1",
+  "depth_step_m": 1,
+  "maximum_depth_m": null,
+  "filters": "Finite positive disparity/depth and 0<=u-disparity<width. No stored maximum depth cutoff.",
+  "coordinate_system": "x right, y down, z forward; metres",
+  "display_max_px": 439.9486389160156,
+  "tiers": {
+    "preview": {
+      "stride": 6,
+      "height": 207,
+      "width": 368,
+      "colors": "assets/scenes/001/rgb-preview.cf9ae2c2dd23.rgb.gz"
+    },
+    "detail": {
+      "stride": 3,
+      "height": 414,
+      "width": 736,
+      "colors": "assets/scenes/001/rgb-detail.8d6cf6ab0251.rgb.gz"
+    }
+  },
+  "models": {
+    "ours": {
+      "points": 2617199,
+      "disparity_sha256": "3d8468c19c661eebf43631f3d03c3ff35880aa26cb412ad474a9c2cef2b44f97",
+      "tiers": {
+        "preview": {
+          "points": 72602,
+          "depth": "assets/scenes/001/ours-preview.c407f6100ebf.depth.gz"
+        },
+        "detail": {
+          "points": 290661,
+          "depth": "assets/scenes/001/ours-detail.c12b3fad48ac.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.2644720673561096,
+        3795.671875
+      ],
+      "denoising_statistics": {
+        "input_points": 290661,
+        "locally_supported_points": 289569,
+        "retained_points": 277873,
+        "normalized_distance_cutoff": 3.722316699432234
+      }
+    },
+    "foundation": {
+      "points": 2610466,
+      "disparity_sha256": "f74754301a6daee18cd06b50a02d2cf086ba79f6b4df3031354b42135e41075a",
+      "tiers": {
+        "preview": {
+          "points": 72422,
+          "depth": "assets/scenes/001/foundation-preview.83756fda8664.depth.gz"
+        },
+        "detail": {
+          "points": 289973,
+          "depth": "assets/scenes/001/foundation-detail.e565c0d73bcd.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.26462656259536743,
+        5.3262739181518555
+      ],
+      "denoising_statistics": {
+        "input_points": 289973,
+        "locally_supported_points": 287813,
+        "retained_points": 280464,
+        "normalized_distance_cutoff": 4.299154833606443
+      }
+    },
+    "waft": {
+      "points": 2617118,
+      "disparity_sha256": "bb547f2dcf469779b91c8f4c755caa1faf2b29e2c5a2587b85973e0d6570a71f",
+      "tiers": {
+        "preview": {
+          "points": 72608,
+          "depth": "assets/scenes/001/waft-preview.d90339f23f0a.depth.gz"
+        },
+        "detail": {
+          "points": 290638,
+          "depth": "assets/scenes/001/waft-detail.1c772b439e00.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.2620547413825989,
+        10.86632251739502
+      ],
+      "denoising_statistics": {
+        "input_points": 290638,
+        "locally_supported_points": 287563,
+        "retained_points": 280760,
+        "normalized_distance_cutoff": 4.5112026143697666
+      }
+    },
+    "prompt": {
+      "points": 2631718,
+      "disparity_sha256": "538ef14207de35c8f8efd8544adb1a73249ee569ac6de2ad3aa6c2c13a75527c",
+      "tiers": {
+        "preview": {
+          "points": 73013,
+          "depth": "assets/scenes/001/prompt-preview.f098c5955fcc.depth.gz"
+        },
+        "detail": {
+          "points": 292287,
+          "depth": "assets/scenes/001/prompt-detail.9dbff6aa147e.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.6657123565673828,
+        5.176017761230469
+      ],
+      "denoising_statistics": {
+        "input_points": 292287,
+        "locally_supported_points": 289372,
+        "retained_points": 279311,
+        "normalized_distance_cutoff": 3.841385898850686
+      }
+    },
+    "monsterpp": {
+      "points": 2608287,
+      "disparity_sha256": "c1cb9dd0de38a7fc7059d00a1c86de6a7e9fd0ba6c0ba0b8be93ae85ec6d01d4",
+      "tiers": {
+        "preview": {
+          "points": 72357,
+          "depth": "assets/scenes/001/monsterpp-preview.b5fdbda7354d.depth.gz"
+        },
+        "detail": {
+          "points": 289707,
+          "depth": "assets/scenes/001/monsterpp-detail.ddbfca0575e5.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.30053937435150146,
+        12.613175392150879
+      ],
+      "denoising_statistics": {
+        "input_points": 289707,
+        "locally_supported_points": 284268,
+        "retained_points": 274569,
+        "normalized_distance_cutoff": 5.160145265773774
+      }
+    }
+  },
+  "images": {
+    "ours": "assets/scenes/001/ours.e189c501dda9.webp",
+    "foundation": "assets/scenes/001/foundation.2fc9fa938c60.webp",
+    "waft": "assets/scenes/001/waft.8d1298c6a426.webp",
+    "prompt": "assets/scenes/001/prompt.7d22b64d6ea2.webp",
+    "monsterpp": "assets/scenes/001/monsterpp.cdbc25af055b.webp",
+    "input": "assets/scenes/001/input.fec6ceea5a39.webp",
+    "right": "assets/scenes/001/right.0e50ec131d43.webp"
+  },
+  "camera_target_depth_m": 0.8355689971067065,
+  "scene_max_depth_m": 3795.671875
+}

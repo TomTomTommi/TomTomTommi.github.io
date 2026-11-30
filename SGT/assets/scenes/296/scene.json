@@ -1,0 +1,186 @@
+{
+  "number": 296,
+  "scene": "demo_Explorer_HD720_SN28883284_15-55-00",
+  "subject": "Kitchen appliances",
+  "K": [
+    [
+      534.315,
+      0.0,
+      635.425
+    ],
+    [
+      0.0,
+      534.395,
+      364.17
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "baseline_m": 0.120134,
+  "native_image_size": [
+    1280,
+    720
+  ],
+  "calibration_source": "evaluation/20261104-realworld-qualitative/all-samples/interactive/calibration/SN28883284.conf",
+  "calibration_basis": "ZED factory calibration for serial 28883284, LEFT_CAM_HD. HD2K intrinsics and baseline match the existing reference exactly.",
+  "calibration_sha256": "619e7dcb538a54fca3b09b0c909eccf327aef6df8e4d77c2cbc3848c68f4336f",
+  "left_image_sha256": "d5d3f7c51e1540b6028a3fca36ba9b8a461a7ef246c10df08388892c687e5b4e",
+  "calibration_status": "factory_HD720",
+  "calibration_note": "",
+  "format": "depth-grid-f32-v1",
+  "depth_step_m": 1,
+  "maximum_depth_m": null,
+  "filters": "Finite positive disparity/depth and 0<=u-disparity<width. No stored maximum depth cutoff.",
+  "coordinate_system": "x right, y down, z forward; metres",
+  "display_max_px": 131.21449279785156,
+  "tiers": {
+    "preview": {
+      "stride": 6,
+      "height": 120,
+      "width": 214,
+      "colors": "assets/scenes/296/rgb-preview.679f63e670ae.rgb.gz"
+    },
+    "detail": {
+      "stride": 3,
+      "height": 240,
+      "width": 427,
+      "colors": "assets/scenes/296/rgb-detail.e82218ab0d5a.rgb.gz"
+    }
+  },
+  "models": {
+    "ours": {
+      "points": 853228,
+      "disparity_sha256": "be5fd3a86b1dceec2bb83f7414e1116462bc74c34d6d6ffda7636ecd916668a5",
+      "tiers": {
+        "preview": {
+          "points": 23730,
+          "depth": "assets/scenes/296/ours-preview.d36a0b1ccb55.depth.gz"
+        },
+        "detail": {
+          "points": 94801,
+          "depth": "assets/scenes/296/ours-detail.d71313e22a75.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.4769333600997925,
+        1.296520471572876
+      ],
+      "denoising_statistics": {
+        "input_points": 94801,
+        "locally_supported_points": 94630,
+        "retained_points": 91781,
+        "normalized_distance_cutoff": 3.095214251640636
+      }
+    },
+    "foundation": {
+      "points": 864030,
+      "disparity_sha256": "a143974a860d4362ba49ca2c33ca538bbf503481def8c6ffa64c0e721d7800d5",
+      "tiers": {
+        "preview": {
+          "points": 24036,
+          "depth": "assets/scenes/296/foundation-preview.23419ff99a13.depth.gz"
+        },
+        "detail": {
+          "points": 95998,
+          "depth": "assets/scenes/296/foundation-detail.479e3545421d.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.4786789119243622,
+        1.3027033805847168
+      ],
+      "denoising_statistics": {
+        "input_points": 95998,
+        "locally_supported_points": 95761,
+        "retained_points": 93196,
+        "normalized_distance_cutoff": 3.244124470849907
+      }
+    },
+    "waft": {
+      "points": 856857,
+      "disparity_sha256": "e186b800bd193b4f88f8c0207b013445f5cf0e7b62b383a862811b6ee82fed97",
+      "tiers": {
+        "preview": {
+          "points": 23838,
+          "depth": "assets/scenes/296/waft-preview.364c97ba1d9e.depth.gz"
+        },
+        "detail": {
+          "points": 95204,
+          "depth": "assets/scenes/296/waft-detail.a889f2ec44f8.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.47653940320014954,
+        1.31630277633667
+      ],
+      "denoising_statistics": {
+        "input_points": 95204,
+        "locally_supported_points": 94640,
+        "retained_points": 91458,
+        "normalized_distance_cutoff": 3.493145853875411
+      }
+    },
+    "prompt": {
+      "points": 862009,
+      "disparity_sha256": "34b0de00ff92f6fd182046ddacc0fb7482863fd637a63453cdf0d5c4fc81e079",
+      "tiers": {
+        "preview": {
+          "points": 23976,
+          "depth": "assets/scenes/296/prompt-preview.6ecc779d48ff.depth.gz"
+        },
+        "detail": {
+          "points": 95780,
+          "depth": "assets/scenes/296/prompt-detail.f33b4561c467.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.4786272644996643,
+        1.3213181495666504
+      ],
+      "denoising_statistics": {
+        "input_points": 95780,
+        "locally_supported_points": 95324,
+        "retained_points": 92706,
+        "normalized_distance_cutoff": 3.4143160715005303
+      }
+    },
+    "monsterpp": {
+      "points": 859505,
+      "disparity_sha256": "c94a3af58787648d75d234fbf510ff0795fd16422627db203f3b91488dc3b003",
+      "tiers": {
+        "preview": {
+          "points": 23911,
+          "depth": "assets/scenes/296/monsterpp-preview.be2a03a3c68c.depth.gz"
+        },
+        "detail": {
+          "points": 95509,
+          "depth": "assets/scenes/296/monsterpp-detail.f5777d4f0f3f.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.42750126123428345,
+        1.3039783239364624
+      ],
+      "denoising_statistics": {
+        "input_points": 95509,
+        "locally_supported_points": 95122,
+        "retained_points": 92185,
+        "normalized_distance_cutoff": 3.266668142082649
+      }
+    }
+  },
+  "images": {
+    "ours": "assets/scenes/296/ours.48027996e0a4.webp",
+    "foundation": "assets/scenes/296/foundation.d4bf9a9a7a2d.webp",
+    "waft": "assets/scenes/296/waft.187679f851d7.webp",
+    "prompt": "assets/scenes/296/prompt.37b2e6ec095e.webp",
+    "monsterpp": "assets/scenes/296/monsterpp.84aca8687e28.webp",
+    "input": "assets/scenes/296/input.ee2aaa7b6728.webp",
+    "right": "assets/scenes/296/right.4a974f7f024a.webp"
+  },
+  "camera_target_depth_m": 0.7880232991311427,
+  "scene_max_depth_m": 1.3213181495666504
+}

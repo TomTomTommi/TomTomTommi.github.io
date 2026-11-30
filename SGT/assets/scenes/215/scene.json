@@ -1,0 +1,184 @@
+{
+  "number": 215,
+  "scene": "demo_Explorer_HD2K_SN28883284_16-22-30",
+  "subject": "Street corner",
+  "K": [
+    [
+      1068.63,
+      0.0,
+      1097.85
+    ],
+    [
+      0.0,
+      1068.79,
+      632.34
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "baseline_m": 0.120134,
+  "native_image_size": [
+    2208,
+    1242
+  ],
+  "calibration_source": "LiteStereo/liteanystereo/run_demo.py",
+  "calibration_basis": "User confirmed same stereo camera as LiteAnyStereo demo",
+  "calibration_sha256": "13ec71d31ac60550ad4ea81019b7cf3b8a7adbf729a3bc98ee798baeece65bfa",
+  "left_image_sha256": "6d150a9ca29994daf494b9fce2d356e801c29c255d27029d62a919133c6fd428",
+  "format": "depth-grid-f32-v1",
+  "depth_step_m": 1,
+  "maximum_depth_m": null,
+  "filters": "Finite positive disparity/depth and 0<=u-disparity<width. No stored maximum depth cutoff.",
+  "coordinate_system": "x right, y down, z forward; metres",
+  "display_max_px": 116.59050750732422,
+  "tiers": {
+    "preview": {
+      "stride": 6,
+      "height": 207,
+      "width": 368,
+      "colors": "assets/scenes/215/rgb-preview.7c48b0c3c2de.rgb.gz"
+    },
+    "detail": {
+      "stride": 3,
+      "height": 414,
+      "width": 736,
+      "colors": "assets/scenes/215/rgb-detail.a970e7adf37c.rgb.gz"
+    }
+  },
+  "models": {
+    "ours": {
+      "points": 2668021,
+      "disparity_sha256": "d4068897a0df4bf6b810cea553aaf84ed9ef3dfeafbc306c7690b179dd66f882",
+      "tiers": {
+        "preview": {
+          "points": 74020,
+          "depth": "assets/scenes/215/ours-preview.71be475de945.depth.gz"
+        },
+        "detail": {
+          "points": 296323,
+          "depth": "assets/scenes/215/ours-detail.f7414f72779c.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        0.8107538819313049,
+        1519.58740234375
+      ],
+      "denoising_statistics": {
+        "input_points": 296323,
+        "locally_supported_points": 272973,
+        "retained_points": 263157,
+        "normalized_distance_cutoff": 5.858627262239759
+      }
+    },
+    "foundation": {
+      "points": 2721240,
+      "disparity_sha256": "060b07a9fd4959cc388d0bce976875bcca9f0e1dccad8afe2a160b142dcf2798",
+      "tiers": {
+        "preview": {
+          "points": 75485,
+          "depth": "assets/scenes/215/foundation-preview.8fab13009e4e.depth.gz"
+        },
+        "detail": {
+          "points": 302188,
+          "depth": "assets/scenes/215/foundation-detail.86db4cd717d2.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        2.000227451324463,
+        157745168.0
+      ],
+      "denoising_statistics": {
+        "input_points": 302188,
+        "locally_supported_points": 243482,
+        "retained_points": 238459,
+        "normalized_distance_cutoff": 11.825980607441984
+      }
+    },
+    "waft": {
+      "points": 2584906,
+      "disparity_sha256": "a9fb260316d3f48937834b0ff33c154a1ceff9267f8b4efa3b64df4c64857164",
+      "tiers": {
+        "preview": {
+          "points": 71639,
+          "depth": "assets/scenes/215/waft-preview.5fcada0c6530.depth.gz"
+        },
+        "detail": {
+          "points": 286915,
+          "depth": "assets/scenes/215/waft-detail.0f050147fdef.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        2.637397289276123,
+        360852576.0
+      ],
+      "denoising_statistics": {
+        "input_points": 286915,
+        "locally_supported_points": 212824,
+        "retained_points": 206334,
+        "normalized_distance_cutoff": 10.638254516945256
+      }
+    },
+    "prompt": {
+      "points": 2707860,
+      "disparity_sha256": "f3e8efe951925ee106fd7a93b18c1dba1a94ad050d4667dd59fb2fe8c6c802fe",
+      "tiers": {
+        "preview": {
+          "points": 75135,
+          "depth": "assets/scenes/215/prompt-preview.2b69a5eb73e4.depth.gz"
+        },
+        "detail": {
+          "points": 300729,
+          "depth": "assets/scenes/215/prompt-detail.9eb918b68bfa.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        2.197481155395508,
+        3446141952.0
+      ],
+      "denoising_statistics": {
+        "input_points": 300729,
+        "locally_supported_points": 254093,
+        "retained_points": 250103,
+        "normalized_distance_cutoff": 10.969849620762776
+      }
+    },
+    "monsterpp": {
+      "points": 2720357,
+      "disparity_sha256": "a7cee86c72982afa296c1dfe7dcf9c4c8c1bae5b980452d603c5fef79a0f69ee",
+      "tiers": {
+        "preview": {
+          "points": 75494,
+          "depth": "assets/scenes/215/monsterpp-preview.346ebaca33c7.depth.gz"
+        },
+        "detail": {
+          "points": 302143,
+          "depth": "assets/scenes/215/monsterpp-detail.9b74e9c26f98.depth.gz"
+        }
+      },
+      "depth_range_m": [
+        2.15834641456604,
+        15097871.0
+      ],
+      "denoising_statistics": {
+        "input_points": 302143,
+        "locally_supported_points": 264138,
+        "retained_points": 257931,
+        "normalized_distance_cutoff": 9.545338962060038
+      }
+    }
+  },
+  "images": {
+    "ours": "assets/scenes/215/ours.5cf0bd0140a8.webp",
+    "foundation": "assets/scenes/215/foundation.814f9fd17012.webp",
+    "waft": "assets/scenes/215/waft.39fe4ee29ebb.webp",
+    "prompt": "assets/scenes/215/prompt.3d4ed2dbdc70.webp",
+    "monsterpp": "assets/scenes/215/monsterpp.9557c197a31b.webp",
+    "input": "assets/scenes/215/input.03a07484865b.webp",
+    "right": "assets/scenes/215/right.88b5d635d6ae.webp"
+  },
+  "camera_target_depth_m": 2.8880847666363976,
+  "scene_max_depth_m": 3446141952.0
+}
